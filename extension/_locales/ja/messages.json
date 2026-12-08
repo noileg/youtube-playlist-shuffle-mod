@@ -1,0 +1,41 @@
+{
+  "extDescription": {
+    "message": "再生リストを本当の意味でシャッフルします"
+  },
+  "optionsHeading": {
+    "message": "この再生リストの設定："
+  },
+  "enabled": {
+    "message": "有効"
+  },
+  "loop": {
+    "message": "ループ"
+  },
+  "reshuffle": {
+    "message": "シャッフルし直す"
+  },
+  "reshuffleTooltip": {
+    "message": "再生リストを取り直して、新しい順番を作ります"
+  },
+  "clear": {
+    "message": "設定を消去（すべての再生リスト）"
+  },
+  "exclusionsHeading": {
+    "message": "除外（すべての再生リスト共通）"
+  },
+  "excludeShorts": {
+    "message": "Shorts を除外"
+  },
+  "skipEndScreen": {
+    "message": "終了画面が出たら次の曲へ"
+  },
+  "excludeTitlesLabel": {
+    "message": "タイトルに次の文字列を含む動画を除外（1行に1つ）："
+  },
+  "fallbackNotice": {
+    "message": "除外の結果、抽選できる曲がありません。通常の順番で再生しています。"
+  },
+  "notInPlaylist": {
+    "message": "再生リストを開いていません。"
+  }
+}

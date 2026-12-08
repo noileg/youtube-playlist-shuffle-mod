@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/index.css">
+    <script src="js/manager.js"></script>
+    <script src="js/popup.js"></script>
+  </head>
+  <body>
+    <a href="https://github.com/nknguyenhc/Youtube-playlist-shuffle" target="_blank" class="mx-auto">
+      <img src="icon/icon-48.png">
+    </a>
+    <div>
+      <h4>Youtube Playlist Shuffle (mod)</h4>
+      <div class="fs-6 mb-1" data-i18n="extDescription">Truly shuffle your Youtube playlists</div>
+      <div id="options" style="display: none">
+        <div data-i18n="optionsHeading">Your options for this playlist:</div>
+        <div class="form-check form-switch">
+          <input class="form-check-input" type="checkbox" role="switch" id="isOn">
+          <label class="form-check-label" for="isOn" data-i18n="enabled">Enabled</label>
+        </div>
+        <div class="form-check form-switch">
+          <input class="form-check-input" type="checkbox" role="switch" id="isLoop">
+          <label class="form-check-label" for="isLoop" data-i18n="loop">Loop</label>
+        </div>
+        <button type="button" class="btn btn-outline-primary icon-button" id="reshuffle" data-i18n-title="reshuffleTooltip">
+          <span data-i18n="reshuffle">Reshuffle</span>
+          <img src="images/reload.png" class="small-icon" alt="">
+        </button>
+        <button type="button" class="btn btn-secondary mt-2" id="reset" data-i18n="clear">Clear my choices (all playlists)</button>
+        <div id="fallback" class="alert alert-warning p-2 mt-2 mb-0 small" style="display: none" data-i18n="fallbackNotice">Nothing left to shuffle after exclusions. Playing in normal order.</div>
+      </div>
+      <div id="message" style="display: none" data-i18n="notInPlaylist">You are not in a Youtube playlist!</div>
+      <hr>
+      <div id="exclusions">
+        <div data-i18n="exclusionsHeading">Exclusions (all playlists)</div>
+        <div class="form-check form-switch">
+          <input class="form-check-input" type="checkbox" role="switch" id="excludeShorts">
+          <label class="form-check-label" for="excludeShorts" data-i18n="excludeShorts">Exclude Shorts</label>
+        </div>
+        <div class="form-check form-switch">
+          <input class="form-check-input" type="checkbox" role="switch" id="skipEndScreen">
+          <label class="form-check-label" for="skipEndScreen" data-i18n="skipEndScreen">Skip to the next song when the end screen appears</label>
+        </div>
+        <label class="form-label small mb-1" for="excludeTitles" data-i18n="excludeTitlesLabel">Exclude videos whose title contains (one per line):</label>
+        <textarea class="form-control form-control-sm" id="excludeTitles" rows="4" spellcheck="false"></textarea>
+      </div>
+    </div>
+  </body>
+</html>

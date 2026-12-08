@@ -1,0 +1,41 @@
+{
+  "extDescription": {
+    "message": "Truly shuffle your Youtube playlists"
+  },
+  "optionsHeading": {
+    "message": "Your options for this playlist:"
+  },
+  "enabled": {
+    "message": "Enabled"
+  },
+  "loop": {
+    "message": "Loop"
+  },
+  "reshuffle": {
+    "message": "Reshuffle"
+  },
+  "reshuffleTooltip": {
+    "message": "Reload the playlist and make a new order"
+  },
+  "clear": {
+    "message": "Clear my choices (all playlists)"
+  },
+  "exclusionsHeading": {
+    "message": "Exclusions (all playlists)"
+  },
+  "excludeShorts": {
+    "message": "Exclude Shorts"
+  },
+  "skipEndScreen": {
+    "message": "Skip to the next song when the end screen appears"
+  },
+  "excludeTitlesLabel": {
+    "message": "Exclude videos whose title contains (one per line):"
+  },
+  "fallbackNotice": {
+    "message": "Nothing left to shuffle after exclusions. Playing in normal order."
+  },
+  "notInPlaylist": {
+    "message": "You are not in a Youtube playlist!"
+  }
+}
