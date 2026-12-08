@@ -2,7 +2,7 @@
 
 [日本語](README.md)
 
-A Chrome extension for shuffle-playing the YouTube playlist "【MV】アイドルマスター ミリオンライブ！" (THE IDOLM@STER MILLION LIVE! music videos) without Shorts, skipping the ~20-second closing jingle on the songs that have one. Songs without the jingle play to the end.
+A Chrome extension for shuffle-playing the YouTube playlist "【MV】アイドルマスター ミリオンライブ！" (THE IDOLM@STER MILLION LIVE! music videos) without Shorts, skipping the ~20-second "town" (てってってー) at the end of the songs that have it. Songs without the town play to the end.
 
 It is a modified version of [nknguyenhc/Youtube-playlist-shuffle](https://github.com/nknguyenhc/Youtube-playlist-shuffle) (MIT License). It was made for the MILLION LIVE! music video playlist, but it also works with other public and unlisted playlists.
 
@@ -12,7 +12,7 @@ It is a modified version of [nknguyenhc/Youtube-playlist-shuffle](https://github
 - No song plays twice within a cycle. With Loop on, a new order is made at the end of each cycle.
 - Excludes Shorts from the draw (on by default).
 - Excludes videos whose titles contain the strings you give, one per line. Full-width and half-width characters, and upper and lower case, are treated as the same.
-- Moves to the next song when the end screen (the boxes linking to other videos at the end of a video) appears (on by default). MILLION LIVE! music videos published from around August 2020 to June 2023 end with a ~20-second jingle, during which the end screen is shown. Only songs that show this end screen are cut short.
+- Moves to the next song when the end screen (the boxes linking to other videos at the end of a video) appears (on by default). MILLION LIVE! music videos published from around August 2020 to June 2023 end with the ~20-second "town", during which the end screen is shown. Only songs that show this end screen are cut short.
 - Does not move on while the video loop (Loop in the right-click menu) is on.
 - Pressing the next button moves to the next song of the shuffle.
 
